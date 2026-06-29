@@ -1,0 +1,94 @@
+
+/* Name: Abdul Shakoor | Date: June 28, 2026 */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+}
+
+/* Main card container */
+.container {
+  width: 260px;
+  margin: 20px auto;
+  background: #fff;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Logo at top */
+.logo {
+  background-image: url("Harvest Food Bank logo.jpg");
+  background-size: cover;
+  background-position: center;
+  width: 140px;
+  height: 140px;
+  margin: 10px auto;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+/* Title text */
+h2 {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+/* Navigation */
+nav ul {
+  padding: 0;
+  margin: 10px auto;
+}
+
+/* Buttons */
+nav li {
+  list-style: none;
+  background-color: #ff5a00;
+  margin: 6px auto;
+  padding: 6px;
+  border-radius: 20px;
+  width: 180px;
+}
+
+/* Button text */
+nav li a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  display: block;
+}
+
+/* Thin inner highlight (like screenshot effect) */
+nav li::after {
+  content: "";
+  display: block;
+  margin: 4px auto 0;
+  width: 80%;
+  height: 2px;
+  background: #ffffff;
+  opacity: 0.6;
+}
+
+/* Mobile text section */
+.mobile {
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+/* Section heading */
+h3 {
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* Phone link */
+.mobile a {
+  color: #2a6db0;
+  text-decoration: none;
+}
+/* Style displays the mobile class */
+.mobile {
+display: inline;
+}
